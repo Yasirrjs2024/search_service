@@ -1,0 +1,8 @@
+# .dockerignore
+# Ignore everything except needed files
+*
+!Dockerfile
+!.dockerignore
+!target/
+!target/quarkus-app/
+!target/quarkus-app/**
